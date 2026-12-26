@@ -11,6 +11,8 @@ Official Homebrew tap for free, open-source macOS apps by [Gaurav Labs](https://
 ## Install Audio Divert
 
 ```bash
+brew tap gauravvyadav/tap
+brew trust gauravvyadav/tap
 brew install --cask gauravvyadav/tap/audiodivert
 ```
 
